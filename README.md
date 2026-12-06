@@ -76,7 +76,7 @@ If you installed Taxilane's hooks for every repository (`taxilane hooks install`
 
 | Endpoint | What it does |
 |---|---|
-| `GET /books` | Every book |
+| `GET /books?page=0&size=10` | One page of books as `{"items": [...], "page", "size", "total"}`; `page` from 0, `size` 1 to 50 (default 10), otherwise 400 |
 | `GET /books/{id}` | One book, or 404 |
 | `POST /books` | Adds a book (`title`, `author`, `publishedYear`) |
 
